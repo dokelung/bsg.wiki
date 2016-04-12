@@ -1,0 +1,8 @@
+Welcome to the bsg wiki!
+========================
+
+Contribution
+------------
+
+1. use `git-flow <http://danielkummer.github.io/git-flow-cheatsheet/>`_
+2. pending...
